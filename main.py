@@ -1,19 +1,19 @@
-"""One-Sentence Office Joke-Off entry: My Bin Was Gone.
+"""One-Sentence Office Joke-Off entry: Layoff Plan, Blue Arms.
 
 Writes one office-life joke to entry.txt in the output directory.
-The joke runs on a routine and its break: the cleaner empties the
-narrator's bin every night for 3 years, so the night the bin itself
-is gone, she knows the narrator was fired before the narrator does.
-The colon stages that missing bin as the final piece of evidence.
+The joke stacks two beats: the narrator erases the whiteboard with
+a shirt sleeve, then has to present the office layoff plan with
+blue arms. The grim news and the clownish appearance collide, and
+the punch lands on the last two words.
 """
 
 import os
 
-# Final line: three years of routine make the missing bin readable
-# at once, and the evidence lands after the colon as the last words.
+# Final line: the layoff plan raises the stakes of the presentation,
+# and "blue arms" closes the sentence as the visual payoff.
 LINE = (
-    "Our cleaner emptied my bin for 3 years, so she knew I was fired "
-    "before I did: my bin was gone."
+    "I erased the whiteboard with my shirt sleeve and presented "
+    "our layoff plan with blue arms."
 )
 
 
