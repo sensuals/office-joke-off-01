@@ -1,18 +1,19 @@
-"""One-Sentence Office Joke-Off entry: Reference Number 1.
+"""One-Sentence Office Joke-Off entry: My Bin Was Gone.
 
 Writes one office-life joke to entry.txt in the output directory.
-The joke runs on three beats: a screen share gone wrong, a resume
-tab that collects 18 views from 18 coworkers, and a manager who
-finds himself listed as reference number 1 on that resume.
+The joke runs on a routine and its break: the cleaner empties the
+narrator's bin every night for 3 years, so the night the bin itself
+is gone, she knows the narrator was fired before the narrator does.
+The colon stages that missing bin as the final piece of evidence.
 """
 
 import os
 
-# Final line: the race becomes an active loss, two clauses carry it,
-# and "my reference" closes the loop on the last words.
+# Final line: three years of routine make the missing bin readable
+# at once, and the evidence lands after the colon as the last words.
 LINE = (
-    "I shared my screen with 18 coworkers and lost the race to close my "
-    "resume tab at 18 views, so my manager asked why he was my reference number 1."
+    "Our cleaner emptied my bin for 3 years, so she knew I was fired "
+    "before I did: my bin was gone."
 )
 
 
