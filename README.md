@@ -1,4 +1,4 @@
-# My Bin Was Gone
+# Thumbprint Signature
 
 Entry for [The One-Sentence Office Joke-Off](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87) on make.fun.
 
@@ -8,4 +8,4 @@ Entry for [The One-Sentence Office Joke-Off](https://make.fun/bounty/u-pucuys-th
 
 `main.py` writes one office-life joke, in a single sentence under 200 characters, to `entry.txt` in the output directory. The line:
 
-> Our cleaner emptied my bin for 3 years, so she knew I was fired before I did: my bin was gone.
+> Signing my promotion packet, I stapled my thumb, so HR filed my bloody thumbprint as my signature.

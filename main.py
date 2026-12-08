@@ -1,19 +1,18 @@
-"""One-Sentence Office Joke-Off entry: Layoff Plan, Blue Arms.
+"""One-Sentence Office Joke-Off entry: Thumbprint Signature.
 
 Writes one office-life joke to entry.txt in the output directory.
-The joke stacks two beats: the narrator erases the whiteboard with
-a shirt sleeve, then has to present the office layoff plan with
-blue arms. The grim news and the clownish appearance collide, and
-the punch lands on the last two words.
+The joke turns a signing accident into the signature itself: the
+narrator staples a thumb on the promotion packet, and HR files the
+bloody thumbprint as the signature, so the wound closes the deal.
 """
 
 import os
 
-# Final line: the layoff plan raises the stakes of the presentation,
-# and "blue arms" closes the sentence as the visual payoff.
+# Final line: the stapled thumb becomes the signature, and the
+# word "signature" closes the sentence as the visual payoff.
 LINE = (
-    "I erased the whiteboard with my shirt sleeve and presented "
-    "our layoff plan with blue arms."
+    "Signing my promotion packet, I stapled my thumb, so HR "
+    "filed my bloody thumbprint as my signature."
 )
 
 
