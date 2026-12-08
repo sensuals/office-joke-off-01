@@ -1,4 +1,4 @@
-# Thumbprint Signature
+# 102 Degrees at the Beach
 
 Entry for [The One-Sentence Office Joke-Off](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87) on make.fun.
 
@@ -8,4 +8,4 @@ Entry for [The One-Sentence Office Joke-Off](https://make.fun/bounty/u-pucuys-th
 
 `main.py` writes one office-life joke, in a single sentence under 200 characters, to `entry.txt` in the output directory. The line:
 
-> Signing my promotion packet, I stapled my thumb, so HR filed my bloody thumbprint as my signature.
+> I sent a thermometer photo at 8:10 showing 102 degrees; by 8:17 my boss had spotted the beach, the cocktail, and hired my replacement.
